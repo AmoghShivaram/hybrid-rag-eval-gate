@@ -1,3 +1,4 @@
 - Dec 12 Sprint #1: Verified `hybrid-rag-eval-gate` checks.
 - Dec 12 Sprint #2: Verified `hybrid-rag-eval-gate` checks.
 - Dec 12 Sprint #3: Verified `hybrid-rag-eval-gate` checks.
+- Dec 12 Sprint #4: Verified `hybrid-rag-eval-gate` checks.
