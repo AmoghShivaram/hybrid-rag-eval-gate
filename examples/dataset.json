@@ -1,0 +1,22 @@
+{
+  "documents": {
+    "borrow": "Members can borrow up to six books at a time. Each loan lasts three weeks.",
+    "renew": "Renew a loan online or at the desk, unless another member has reserved the book.",
+    "fines": "Late returns cost ten cents a day. Fines stop at five dollars.",
+    "rooms": "Study rooms can be booked for two hours. Bring your card to collect the key.",
+    "print": "Printing costs five cents a page in black and white. Colour printing is not available.",
+    "hours": "The library opens at nine on weekdays and at eleven on Sundays. It closes on public holidays.",
+    "card": "To join, bring a photo identity document. A replacement card costs two dollars.",
+    "kids": "Story time for children is on Saturday morning in the reading corner."
+  },
+  "questions": [
+    {"question": "How many books can I borrow?", "relevant": ["borrow"]},
+    {"question": "can i renewing my lones online", "relevant": ["renew"]},
+    {"question": "What does it cost to print a page?", "relevant": ["print"]},
+    {"question": "librery opning time on sunday", "relevant": ["hours"]},
+    {"question": "How do I book a study room?", "relevant": ["rooms"]},
+    {"question": "What happens if I return a book late?", "relevant": ["fines"]},
+    {"question": "childrens storytime", "relevant": ["kids"]},
+    {"question": "I lost my card, what does a new one cost?", "relevant": ["card"]}
+  ]
+}
